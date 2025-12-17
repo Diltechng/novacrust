@@ -23,7 +23,7 @@ export const Form = ({ children }: FormProps) => {
         />
         <Header title="Recipient details" />
       </div>
-      <div className="space-y-2 flex flex-col gap-20">{children}</div>;
+      <div className="space-y-2 flex flex-col gap-20">{children}</div>
     </div>
   );
 };
